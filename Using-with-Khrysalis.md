@@ -61,3 +61,19 @@ khrysalis {
     webSourceFolder = rootDir.resolve("web/src/app")
 }
 ```
+
+## Server
+
+The server simply needs to depend on the shared module.
+
+```kotlin
+dependencies { 
+    // ...
+    api(project(":shared"))
+}
+
+## Generating Documentation
+
+If you use the meta endpoints (`ServerPath.metaEndpoints()`), you can visit that path and download the generated API from the documentation page directly.
+
+Alternatively, you can use the function `Documentable.kotlinSdkLocal()` to dump the SDK directly into your project.
